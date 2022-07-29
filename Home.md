@@ -1,5 +1,7 @@
 # Welcome to the TheLWBlockFoundation wiki! (White Papers) #
 
+
+
 ### About
 
 **The Lake Worth (LW) Block Foundation Mission:**
@@ -19,3 +21,24 @@ The list of community partners will be directly listed in the directory, with th
 * Middle and High School: Allows reach of students, and potential opportunity to start a club or organization. Provide direct mentorship to students, and give opportunity to first participate in an internship and accelerator/incubator program. 
 * Church: Allows reach and word of mouth of the program. Can share programs with digital marketing strategies for ease of signing up for participants. 
 * Community Programs: Allows reach of students with use of digital marketing
+
+
+* For the Children (FTC, inc.) and similar programs
+* TRIO, Upperbound
+* Lake Worth Rec. 
+* Armstrong Training
+* *Create Coding Club @ LWCHS
+* Access for Students Without Computers near a Partner (***See Below list of Partners)
+* Have remote areas to work in and develop or have philanthropy opportunities (popup space)
+* Raise money to purchase computers 
+* To purchase refurbished laptops and desktop computers 
+* To purchase chromebook and provide instructions on how to do everything on the cloud
+* Provide resources to get 
+* Raise money to use office space in the flea market, and other places
+* Have internet popup vans to provide subscriptions in certain areas, schools, events, etc…
+* Have people sponsor for ad space in the community
+* Build wifi infrastructure for market to charge
+* Give opportunity for market to offer wifi services for profit in exchange for space
+* Offer to create website
+* Use interns to create different development applications
+* Use interns to help expand program, open source
