@@ -130,4 +130,14 @@ After working on the basic, Front End Development curriculum, you will have the 
 * **Generate templates for resume**, Create database of resumes you do
 * **Generate template for website**, Create personal and visual biography 
 
+### Web Development Tools
+** UX/UI and Toolkits
+* Creating different tools using systems in place to make developers jobs easier
+* Create packages to develop quicker website and updates
 
+** Developer Tools
+* Google as a development tool
+* Navigating stack exchange
+* Reddit and other online forums
+* Utilizing Github
+* Search Engine Optimization
