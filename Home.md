@@ -37,4 +37,33 @@ The list of community partners will be directly listed in the directory, with th
 * Program to Higher Education (College)
 * Video Game Development with Roblox
 
-### **Full Stack Development Curriculum:**
+## Overview 
+### **Introduction to Web Development:**
+
+In the web development curriculum, you will learn as much basic information needed to create a basic website with minimal changes to get your feet wet in web development and coding. You will be able to learn basic information to change colors, add text, and other things to your first webpage.
+* Learn html
+* Learn basic CSS
+* Building registration and survey forms with html
+* Learn responsive web design with javascript
+* Create technical docs page
+* Create landing page
+* Build Personal Portfolio Webpage
+
+### **Front End Development**
+After learning how to do basic web development, you will have the opportunity to curate and better your page by working on the Front End Development curriculum. This is where you will learn how to implement frameworks, create buttons and functions to your website, and add jQuery to function on your website properly.
+* Learn frameworks, bootstrap
+* Create Buttons with bootstrap
+* Change fonts, size, etc for all buttons
+* Building responsive buttons
+* Use jQuery to select, remove, clone, and modify different elements on the page
+* Use react to create different components, manage data, use different lifecycle methods like componentDidMount
+
+### **Back End Development and APIs**
+After working on the basic, Front End Development curriculum, you will have the option to complete the Back End Development and APIs curriculum.
+* Manage development packages with Node Pack Manager
+* Basic Node and Express
+* Learning basic database application
+* Use backend microservices
+* Creating timestamps
+* URL Shortener
+
