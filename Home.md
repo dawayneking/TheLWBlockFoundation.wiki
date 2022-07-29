@@ -143,6 +143,7 @@ After working on the basic, Front End Development curriculum, you will have the 
 * Search Engine Optimization
 
 **For Students**
+
 * Mental health: Ensuring technology is an addition to life, and should not be held paramount to ones happiness, not staying glued to computer screen, being able to healthily navigate the internet safety
 * Cyber bullying: Knowing what to do, and how to conduct yourself in situations online. It may not be considered bullying, but you can learn as an internet user how to mitigate bullying or harassment online. 
 * Unplugging: Getting outside, and getting active away from technology. With a certain amount of time put into something, you learn and develop a skill. The more you spend online, the more you need to be able to spend time away doing something you deem as a hobby or source of mindfulness
@@ -152,7 +153,9 @@ After working on the basic, Front End Development curriculum, you will have the 
 * Internet Financial Literacy: Being able to navigate the internet knowing how to conduct yourself. Spending frivolously happens quickly when you don’t know physical and digital money are the same. You need to be able to make responsible decision without being limited. 
 * E-commerce Safety: Being able to navigate the internet’s e-commerce without accidentally spending on the wrong accord. Being able to make limitations are not the same as having trust between parents and children.
 * Spam, malware, viruses: Being able to stay safe on the internet. There are many people trying to get personal information, and what you wouldn’t get any information in person. This is the same outlook you need to look at when navigating emails, communicating with the internet, etc…
+
 **For Parents**
+
 * Purchasing Computer for Bargain: Being able to get started for the family and making the right purchase for a frugal investment. Setting up a decent computer will save you from making too large of an investment, and strain relationship with the students as you may not see the benefit of your purchase. Getting a computer for your child should not be looked at as an investment, but as a learning tool you can use to assist in their development as a young adult navigating the ever changing world. 
 * Choosing Network/Data Service (Internet Service Provider for Router): With an investment such as a computer, you need to be able to have all the tools needed to fully and efficiently use the computer. Choosing the right network means being able to power your computer and other mobile household devices to the internet. This can provide sometimes a discount on providers on data services when downgrading to the lowest plan, and opting to use wifi at home.
 * Navigating Internet: Knowing how to navigate the internet and ensuring you know information your child can have. The parents responsibility does and should not stop with the purchase of the computer, and setting up the data services. To keep your child safe, you need to have a sense of trust with the users of the accounts, knowledge of what can be done, and the senes to use the computer and get better yourself. 
