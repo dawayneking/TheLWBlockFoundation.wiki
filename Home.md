@@ -21,10 +21,20 @@ The list of community partners will be directly listed in the directory, with th
 * Middle and High School: Allows reach of students, and potential opportunity to start a club or organization. Provide direct mentorship to students, and give opportunity to first participate in an internship and accelerator/incubator program. 
 * Church: Allows reach and word of mouth of the program. Can share programs with digital marketing strategies for ease of signing up for participants. 
 * Community Programs: Allows reach of students with use of digital marketing
+
 * Access for Students Without Computers near a Partner (***See Below list of Partners)
 * Have remote areas to work in and develop or have philanthropy opportunities (popup space)
 * Raise money to purchase computers 
+
 * Raise money to use office space in the flea market, and other places
 * Have internet popup vans to provide subscriptions in certain areas, schools, events, etc…
 * Have people sponsor for ad space in the community
 
+### Programs: 
+* Full Stack Development
+* Entrepreneurship Accelerator and Incubators
+* Personal and Business Finance Principles
+* Program to Higher Education (College)
+* Video Game Development with Roblox
+
+### **Full Stack Development Curriculum:**
