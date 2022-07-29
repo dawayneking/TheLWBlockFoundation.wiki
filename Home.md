@@ -1,6 +1,4 @@
-# Welcome to the TheLWBlockFoundation wiki! #
-
-## The LW Block Foundation (White Papers) 
+# Welcome to the TheLWBlockFoundation wiki! (White Papers) #
 
 ### About
 
