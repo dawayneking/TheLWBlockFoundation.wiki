@@ -131,7 +131,7 @@ After working on the basic, Front End Development curriculum, you will have the 
 * **Generate template for website**, Create personal and visual biography 
 
 ### Web Development Tools
-**UX/UI and Toolkits
+**UX/UI and Toolkits**
 * Creating different tools using systems in place to make developers jobs easier
 * Create packages to develop quicker website and updates
 
