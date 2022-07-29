@@ -67,3 +67,38 @@ After working on the basic, Front End Development curriculum, you will have the 
 * Creating timestamps
 * URL Shortener
 
+### Course Curriculum
+**Responsive Web Design**
+* Learn html utilizing basic functions such as photos, buttons, and other simple elements to your webpage
+* Learn html forms by building a basic registration form
+* Learn html to build a survey form to collect data from users
+* Learn accessibility by building a quiz, and making your webpage easy for all people to use - including people with disabilities.
+* Create a technical documentation page to serve as an instruction or reference for a topic
+* Create a product landing page to market a product of your choice
+* Create a personal portfolio webpage to showcase skills, interest, etc…
+* Responsive Web Design Principles
+
+**Back End Development and APIs**
+* Managing Packages with NPM (Node Package Manager), a command line tool to install, create, and share packages of javascript code written for Node.js. There are many source packages available on npm.
+* Learn Basic Node and Express, a javascript runtime that allows developers to write backend (server-side) programs in javascript. Node.js comes with a handful of built in modules - small independent programs - which include http, and file system which acts like a server and a module to read and modify files
+* Build your own APIs, creating 5 different microservices (small applications that are limited in scope)
+
+**Database Applications**
+
+**Javascript Algorithms and Data Structures**
+* Use Javascript to make web pages interactive. 
+* Learn fundamental programming concepts in javascript with basic data structures like numbers and strings. 
+* Learn to work with arrays, objects, functions, loops, if/else statements, and more.
+* Learn debugging to go through code, find any issues, and fix them
+* Learn issues in code with generally 3 forms:
+* Learn Basic Data Structures, where data can be stored and accessed in many ways - in addition to common structures such as arrays and objects
+* Learn basic algorithm scripting, which is a series of step-by-step instructions that describes how to do something
+* Learn basic principles of Object Oriented Programming in javascript, including the “this” keyword, prototype chains, constructors, and inheritance
+* Learn functional programming, to organize code into smaller and basic functions to build complex programs
+* Learn Intermediate Algorithm Scripting to test skills with the basics of Algorithmic Thinking and Object Oriented Programming
+
+**Machine Learning with Python**
+* Work with Tensorflow, an open source framework that makes machine learning and neural networking easier to use
+* Learn How Neural Networks Works, which is the core of artificial intelligence
+* Machine Learning with Python Projects
+
