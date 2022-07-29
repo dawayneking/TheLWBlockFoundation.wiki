@@ -142,6 +142,7 @@ After working on the basic, Front End Development curriculum, you will have the 
 * Utilizing Github
 * Search Engine Optimization
 
+### Non Technical Information 
 **For Students**
 
 * Mental health: Ensuring technology is an addition to life, and should not be held paramount to ones happiness, not staying glued to computer screen, being able to healthily navigate the internet safety
